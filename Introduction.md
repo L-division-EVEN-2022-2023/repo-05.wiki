@@ -4,31 +4,31 @@
 
  1. Name: Abhay Hosakoti
 
-   Roll no:1205
+    Roll no:1205
 
-   USN:01fe22bcs161
+    USN:01fe22bcs161
    
  2. Name: Divyashree Shetti
 
-   Roll no:1231
+    Roll no:1231
 
-   USN:01fe22bcs188
+    USN:01fe22bcs188
 
  3. Name: Shribhakti.S.Vibhuti
 
-   Roll no:1237
+    Roll no:1237
 
-   USN:01fe22bci048
+    USN:01fe22bci048
 
 
  4. Name: Spoorti Kurubar
 
-   Roll no:1248
+    Roll no:1248
 
-   USN:01fe22bei032
+    USN:01fe22bei032
 
- 5. Name: Vinayak mulimani
+ 5. Name: Vinayak Mulimani
 
-   Roll no:1253
+    Roll no:1253
 
-   USN:01fe22bee015
+    USN:01fe22bee015
